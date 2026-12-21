@@ -779,6 +779,18 @@ html[data-realm="grimorio"] .hud-pill--premium {
   gap: 10px;
 }
 
+.arcana-face--front {
+  transform: rotateY(0deg);
+  z-index: 2;
+  opacity: 1;
+  transition: opacity 0.25s ease;
+}
+
+.arcana-card.is-flipped .arcana-face--front {
+  opacity: 0;
+  pointer-events: none;
+}
+
 .arcana-card.has-video .arcana-face--front {
   border-color: var(--gold);
 }
@@ -787,9 +799,19 @@ html[data-realm="grimorio"] .hud-pill--premium {
   position: absolute;
   inset: 0;
   transform: rotateY(180deg);
+  z-index: 1;
+  opacity: 0;
+  pointer-events: none;
   justify-content: space-between;
   text-align: center;
   padding: 20px;
+  transition: opacity 0.25s ease 0.12s;
+}
+
+.arcana-card.is-flipped .arcana-face--back {
+  z-index: 5;
+  opacity: 1;
+  pointer-events: auto;
 }
 
 .arcana-top { display: flex; justify-content: space-between; align-items: center; font-family: var(--font-mono); font-size: 10px; letter-spacing: 0.1em; }
@@ -1350,16 +1372,38 @@ html[data-realm="grimorio"] .codex-book-shell {
   position: relative;
 }
 
+.folio-face--front {
+  transform: rotateY(0deg);
+  z-index: 2;
+  opacity: 1;
+  transition: opacity 0.25s ease;
+}
+
+.folio-card.is-flipped .folio-face--front {
+  opacity: 0;
+  pointer-events: none;
+}
+
 .folio-face--back {
   position: absolute;
   inset: 0;
   transform: rotateY(180deg);
+  z-index: 1;
+  opacity: 0;
+  pointer-events: none;
   align-items: center;
   justify-content: center;
   text-align: center;
   padding: 20px 12px;
   background: var(--card-bg);
   border: 1px dashed var(--border);
+  transition: opacity 0.25s ease 0.12s;
+}
+
+.folio-card.is-flipped .folio-face--back {
+  z-index: 5;
+  opacity: 1;
+  pointer-events: auto;
 }
 
 .folio-ornament {

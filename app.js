@@ -1397,11 +1397,14 @@
       state.bookIndex = Number(e.target.value);
       renderBookFolio(0);
     });
-    document.getElementById("folio-flip-btn")?.addEventListener("click", () => {
+    document.getElementById("folio-flip-btn")?.addEventListener("click", (e) => {
+      e.stopPropagation();
+      card?.classList.remove("turn-next", "turn-prev");
       card?.classList.add("is-flipped");
       playPageRustle();
     });
-    document.getElementById("folio-unflip-btn")?.addEventListener("click", () => {
+    document.getElementById("folio-unflip-btn")?.addEventListener("click", (e) => {
+      e.stopPropagation();
       card?.classList.remove("is-flipped");
       playPageRustle();
     });
