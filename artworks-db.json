@@ -1,7 +1,7 @@
 {
   "generatedAt": "2026-11-19T15:36:18.344892",
   "config": {
-    "activeGate": "all",
+    "activeGate": "sound",
     "soundSequence": [
       0,
       2,
