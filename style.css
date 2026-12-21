@@ -18,6 +18,7 @@
   --border: rgba(230, 198, 119, 0.28);
   --card-bg: #0B1022;
   --card-shadow: 0 18px 46px rgba(0, 0, 0, 0.65);
+  --constellation-line: rgba(230, 198, 119, 0.34);
 
   --font-display: 'Cinzel', Georgia, serif;
   --font-serif: 'Cormorant Garamond', Georgia, serif;
@@ -25,20 +26,21 @@
   --hud-h: 60px;
 }
 
-/* REGNO II: GRIMORIO VENEZIANO (Carta Antica & Oro) */
+/* REGNO II: GRIMORIO VENEZIANO (Pergamena Antica Scurita & Inchiostro Bronzo/Seppia) */
 html[data-realm="grimorio"] {
-  --bg: #EFE7D6;
-  --bg-surface: #E5DAC2;
-  --bg-hud: rgba(239, 231, 214, 0.94);
-  --text: #1B1510;
-  --text-muted: rgba(27, 21, 16, 0.66);
-  --gold: #8F6B29;
-  --gold-bright: #B88B36;
-  --gold-soft: rgba(143, 107, 41, 0.18);
+  --bg: #CFC0A3;
+  --bg-surface: #C0AF8E;
+  --bg-hud: rgba(207, 192, 163, 0.94);
+  --text: #18120D;
+  --text-muted: rgba(24, 18, 13, 0.70);
+  --gold: #735116;
+  --gold-bright: #9E7325;
+  --gold-soft: rgba(115, 81, 22, 0.20);
   --accent: #8C2422;
-  --border: rgba(143, 107, 41, 0.42);
-  --card-bg: #F6EFE0;
-  --card-shadow: 0 14px 34px rgba(34, 24, 12, 0.16);
+  --border: rgba(102, 71, 18, 0.50);
+  --card-bg: #E4D7BE;
+  --card-shadow: 0 16px 38px rgba(30, 20, 8, 0.22);
+  --constellation-line: rgba(78, 52, 14, 0.62);
 }
 
 *, *::before, *::after {
@@ -590,6 +592,7 @@ html[data-realm="grimorio"] .hud-pill--premium {
 .map-viewport.is-dragging { cursor: grabbing; }
 .map-world { position: absolute; top: 0; left: 0; transform-origin: 0 0; will-change: transform; }
 .constellation-svg { position: absolute; top: 0; left: 0; pointer-events: none; overflow: visible; }
+.constellation-svg line { stroke: var(--constellation-line); transition: stroke 0.5s ease; }
 
 .map-node {
   position: absolute;
@@ -1290,12 +1293,12 @@ html[data-realm="grimorio"] .hud-pill--premium {
 
 html[data-realm="grimorio"] .codex-book-shell {
   box-shadow:
-    inset 22px 0 28px rgba(68, 46, 20, 0.24),
-    7px 0 0 -2px #E4D6B8,
-    9px 0 0 -1px rgba(143, 107, 41, 0.5),
-    14px 0 0 -3px #DFCFAF,
-    16px 0 0 -2px rgba(143, 107, 41, 0.4),
-    0 22px 48px rgba(42, 28, 12, 0.22);
+    inset 22px 0 28px rgba(58, 38, 14, 0.28),
+    7px 0 0 -2px #D5C4A6,
+    9px 0 0 -1px rgba(115, 81, 22, 0.55),
+    14px 0 0 -3px #CBB998,
+    16px 0 0 -2px rgba(115, 81, 22, 0.45),
+    0 22px 48px rgba(36, 24, 10, 0.26);
 }
 
 /* Gilded Book Spine Line */

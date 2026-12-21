@@ -544,7 +544,7 @@
     state.bookIndex = 0;
     document.documentElement.setAttribute("data-realm", realm);
     const metaTheme = document.querySelector('meta[name="theme-color"]');
-    if (metaTheme) metaTheme.setAttribute("content", realm === "celestiale" ? "#060914" : "#EFE7D6");
+    if (metaTheme) metaTheme.setAttribute("content", realm === "celestiale" ? "#060914" : "#CFC0A3");
 
     document.querySelectorAll(".realm-btn").forEach((b) => {
       b.classList.toggle("is-active", b.dataset.setRealm === realm);
@@ -677,7 +677,7 @@
 
     let linesMarkup = "";
     for (let i = 1; i < coords.length; i++) {
-      linesMarkup += `<line x1="${coords[i - 1].x}" y1="${coords[i - 1].y}" x2="${coords[i].x}" y2="${coords[i].y}" stroke="rgba(230,198,119,0.24)" stroke-width="1" stroke-dasharray="4 6" />`;
+      linesMarkup += `<line x1="${coords[i - 1].x}" y1="${coords[i - 1].y}" x2="${coords[i].x}" y2="${coords[i].y}" stroke="var(--constellation-line)" stroke-width="1.35" stroke-dasharray="4 6" />`;
     }
     svgEl.innerHTML = linesMarkup;
     centerMap();
