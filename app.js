@@ -777,7 +777,6 @@
           <div class="arcana-face arcana-face--front">
             <div class="arcana-top">
               <span class="arcana-roman">LAMINA ${art.roman}</span>
-              <span class="arcana-stage">${art.year}</span>
             </div>
             <div class="arcana-media">
               <img src="${art.thumb}" alt="${art.title}" loading="lazy" decoding="async" />
@@ -795,7 +794,6 @@
           <div class="arcana-face arcana-face--back">
             <div class="arcana-top">
               <span class="arcana-roman">ARCANO ${art.roman}</span>
-              <span class="arcana-stage">${art.year}</span>
             </div>
             <p class="arcana-back-oracle">«${art.oracle}»</p>
             <div class="arcana-back-formula">${art.formula}</div>

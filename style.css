@@ -816,7 +816,6 @@ html[data-realm="grimorio"] .hud-pill--premium {
 
 .arcana-top { display: flex; justify-content: space-between; align-items: center; font-family: var(--font-mono); font-size: 10px; letter-spacing: 0.1em; }
 .arcana-roman { color: var(--gold); font-weight: 700; }
-.arcana-stage { color: var(--text-muted); font-size: 9px; }
 
 .arcana-media {
   position: relative;
