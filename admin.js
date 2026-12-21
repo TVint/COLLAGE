@@ -236,19 +236,7 @@
           ${art.video ? `<span class="cms-card__vid">▶ MP4</span>` : ""}
         </div>
         <div class="cms-card__title">${art.roman} · ${art.title}</div>
-        <div class="cms-card__stages">
-          ${STAGES.map((st) => `<button type="button" class="q-stage ${art.stage === st.key ? "is-active" : ""}" data-qstage="${st.key}">${st.short}</button>`).join("")}
-        </div>
       `;
-
-      card.querySelectorAll("[data-qstage]").forEach((sBtn) => {
-        sBtn.addEventListener("click", (e) => {
-          e.stopPropagation();
-          art.stage = sBtn.dataset.qstage;
-          renderGrid();
-          if (selectedId === art.id) openInspector(art.id);
-        });
-      });
 
       card.addEventListener("click", () => openInspector(art.id));
       grid.appendChild(card);
@@ -271,7 +259,6 @@
     document.getElementById("ins-roman").value = art.roman || "";
     document.getElementById("ins-year").value = art.year || 2026;
     document.getElementById("ins-era").value = art.era || "celestiale";
-    document.getElementById("ins-stage").value = art.stage || "NIGREDO";
     document.getElementById("ins-formula").value = art.formula || "";
     document.getElementById("ins-oracle").value = art.oracle || "";
     document.getElementById("ins-notes").value = art.notes || "";
@@ -315,7 +302,6 @@
       ["ins-roman", "roman"],
       ["ins-year", "year"],
       ["ins-era", "era"],
-      ["ins-stage", "stage"],
       ["ins-formula", "formula"],
       ["ins-oracle", "oracle"],
       ["ins-notes", "notes"],

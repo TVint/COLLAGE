@@ -536,11 +536,7 @@
      4. DUAL REALM & VIEW ENGINE
   ======================================================================== */
   function getActiveArtworks() {
-    let list = ARTWORKS.filter((a) => a.era === state.realm);
-    if (state.view === "grimoire" && state.stageFilter !== "ALL") {
-      list = list.filter((a) => a.stage === state.stageFilter);
-    }
-    return list;
+    return ARTWORKS.filter((a) => a.era === state.realm);
   }
 
   function setRealm(realm) {
@@ -781,7 +777,7 @@
           <div class="arcana-face arcana-face--front">
             <div class="arcana-top">
               <span class="arcana-roman">LAMINA ${art.roman}</span>
-              <span class="arcana-stage">${art.stage}</span>
+              <span class="arcana-stage">${art.year}</span>
             </div>
             <div class="arcana-media">
               <img src="${art.thumb}" alt="${art.title}" loading="lazy" decoding="async" />
@@ -962,7 +958,6 @@
 
     document.getElementById("lb-roman").textContent = `LAMINA ${art.roman}`;
     document.getElementById("lb-title").textContent = art.title;
-    document.getElementById("lb-stage").textContent = art.stage;
     document.getElementById("lb-era-year").textContent = `${art.era === "celestiale" ? "MAPPA CELESTIALE" : "GRIMORIO VENEZIANO"} · ${art.year}`;
     document.getElementById("lb-formula").textContent = art.formula;
     document.getElementById("lb-oracle").textContent = `«${art.oracle}»`;
@@ -1339,7 +1334,6 @@
     }
     if (counterEl) counterEl.textContent = `FOL. ${art.roman} / ${total}`;
 
-    document.getElementById("folio-stage-pill").textContent = art.stage;
     document.getElementById("folio-roman").textContent = `LAMINA ${art.roman}`;
     document.getElementById("folio-title").textContent = art.title;
     document.getElementById("folio-back-roman").textContent = `ARCANO ${art.roman} · ${art.year}`;
